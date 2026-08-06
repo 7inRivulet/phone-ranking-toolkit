@@ -1,0 +1,4 @@
+interface:
+  display_name: "安兔兔榜单写作"
+  short_description: "从榜单数据到官网核验、双库维护和成稿学习的完整工作流"
+  default_prompt: "Use $antutu-ranking 根据我提供的榜单数据完成文章，并逐台核对官网配置与双库记录。"

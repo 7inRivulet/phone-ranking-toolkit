@@ -1,0 +1,25 @@
+.DS_Store
+__pycache__/
+*.pyc
+.pytest_cache/
+.coverage
+
+# Runtime and unpublished material must stay local.
+runtime-state/
+state/
+last-draft.md
+learn-state.json
+learned-ids.txt
+*.draft.md
+*.revision.md
+
+# Mutable ranking databases and captured webpage evidence stay outside Git.
+specs/
+phone_specs.json
+phone_raw.json
+
+# Local editor/config files.
+.idea/
+.vscode/
+*.swp
+*.swo
